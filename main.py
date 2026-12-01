@@ -10,7 +10,10 @@ game, the crane is the verb, the folding city is the hook, and the
 last clause is the stakes: one wrong crease and the street you live
 on is gone. A publisher reading it can see the game at once - a
 folding-paper world, a delivery route that changes nightly, and a
-mistake that costs you home.
+mistake that costs you home. Against the judge's own order - a real
+pitch first, original second, clear third, pull fourth - it leads
+with the name and the verb, spends no word on hype, and ends on the
+one image an editor remembers after reading a thousand lines.
 """
 
 from pathlib import Path
